@@ -6,7 +6,7 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <title>The Reins Report · 2026-W48</title>
+  <title>The Reins Report · 2026-W49</title>
   <style>
 :root {
   --bg:           #ffffff;
@@ -364,9 +364,9 @@ footer .pub-credit { font-size:10px; color:rgba(255,255,255,.2); letter-spacing:
 </style>
   <script>
   (function () {
-  var PICKS = [];
+  var PICKS = [{"id": "68d0da44", "ticker": "COIN", "entry": 107.04, "direction": "short", "stop": 120.0, "target": 95.0, "instrument": "put", "entry_premium": 3.93, "premium": 3.93, "delta": -0.139, "gamma": 0.002, "build_premium": 3.925, "build_spot": 107.04, "pending": false, "account_risk_pct": 7.9, "strike": 105.0, "expiry": "2027-01-15", "is_credit": false, "short_strike": 95.0, "spread_kind": "bear_put", "pnl_weight": 7.9}];
   var PRICE_ASOF = 'Nov 27, 2026';
-  var BUILD_TIME = 'Nov 29, 2:40 PM ET';
+  var BUILD_TIME = 'Nov 29, 3:39 PM ET';
   var SPY_BASE = 741.8818;   // SPY dividend-adjusted close at inception, so live/base is total return (0 = alpha disabled)
 
   // CORS proxies: race for stock price only (option prices come from build time)
@@ -771,8 +771,8 @@ footer .pub-credit { font-size:10px; color:rgba(255,255,255,.2); letter-spacing:
       </div>
     </div>
     <div class="masthead-right">
-      <div class="pub-week">2026-W48</div>
-      <div class="pub-date">November 23 to November 29, 2026 · Updated Nov 29, 2026</div>
+      <div class="pub-week">2026-W49</div>
+      <div class="pub-date">November 30 to December 6, 2026 · Updated Nov 29, 2026</div>
       <div style="margin-top:6px;display:flex;align-items:center;gap:10px;flex-wrap:wrap">
         <div id="live-indicator" style="color:rgba(255,255,255,.4)">⚫ MARKET CLOSED</div>
         <div id="live-ts" style="font-size:9.5px;color:rgba(255,255,255,.28);letter-spacing:.05em"></div>
@@ -786,11 +786,11 @@ footer .pub-credit { font-size:10px; color:rgba(255,255,255,.2); letter-spacing:
 <div class="page-wrap">
 
   <div class="market-overview">
-    <div class="overview-kicker">Market Structure · 2026-W48</div>
-    <div class="overview-theme">I missed my Sunday update during a wild stretch: the S&P fell 8.6% in one week and then jumped 4.7% in a day. Both trades are now closed, Boeing for a small gain and AT&T at its defend level, so I head into December with no open positions.</div>
-    <div class="overview-body"><p>I skipped my Sunday update on November 22, so this one is late. The week of November 16 was brutal: the S&P fell 8.6%, Nvidia lost 23% after its earnings report, and the VIX, the market's fear gauge, hit 35.9. Then stocks snapped back. The S&P rose 4.7% on Monday, November 23, and Nvidia jumped 31% that day. The 10-year Treasury yield eased from 5.15% to 4.93%.</p>
-<p>Both of my trades are closed. AT&T opened at $23.04 on November 25, past my $23 defend level, so the call spread is marked at $0.38 for a $120 loss. It is one more loss on a sold call, which backs up my choice to stop adding them. Boeing never reached its take profit: the spread got to about $10.36 when the stock touched $155.56 on November 20, short of the $12.40 target. It hit its 21-day force-close today, and I closed it at $5.41 for a $79 gain. Realized P/L moved from 4.8% to 4.0%.</p>
-<p>With both closed, I have no open trades going into December. The model did not run this week, and the next full run is Sunday, November 29.</p></div>
+    <div class="overview-kicker">Market Structure · 2026-W49</div>
+    <div class="overview-theme">Stocks bounced 5.6% over Thanksgiving week and the VIX dropped back to 23.8. I start December with one new trade, a Coinbase put spread, sized small with the Fed meeting on December 9.</div>
+    <div class="overview-body"><p>Stocks won back most of the drop. The S&P gained 5.6% over Thanksgiving week, after falling 8.6% the week before, and the VIX fell from 35.9 to 23.8. Materials, tech and communication led at about 7.5%, while utilities and staples lagged. Bitcoin did not join the rally: it sits near $59,900, about 31% below its October peak. The next two weeks belong to the Fed, which meets December 8 to 9, with November inflation out the day after.</p>
+<p>I closed Boeing for a $79 gain and AT&T at its defend level for a $120 loss, so I start December with no open trades. Realized P/L is 4.0%, against an S&P that is down about 1.8% since I started this site in May.</p>
+<p>The model found one trade this week: a Coinbase put spread. Coinbase is down 35% since October 29, and it ranks at the bottom on momentum and estimate revisions. The model wanted two spreads. I bought one, its own Half-Kelly size, because the Fed decision lands while I hold it. I passed on an Intel call spread again: it is a chip stock and a sold call.</p></div>
   </div>
 
   <div class="about-panel">
@@ -816,12 +816,172 @@ footer .pub-credit { font-size:10px; color:rgba(255,255,255,.2); letter-spacing:
 
   <section>
     <div class="section-label">📊 Track Record</div>
-    <div class="stats-row"><div class="stat-card"><div class="stat-val navy">28</div><div class="stat-lbl">Total Picks</div></div><div class="stat-card"><div class="stat-val gold">0</div><div class="stat-lbl">Open</div></div><div class="stat-card"><div class="stat-val muted">28</div><div class="stat-lbl">Closed</div></div><div class="stat-card"><div class="stat-val gain" id="unrealized-pnl-val" data-realized="3.9657">+3.97%</div><div class="stat-lbl">Cumulative P/L</div></div><div class="stat-card"><div class="stat-val loss" id="spy-return-val">-1.83%</div><div class="stat-lbl">S&amp;P 500</div></div><div class="stat-card"><div class="stat-val gain" id="alpha-val" data-spybuild="-1.8280">+5.79%</div><div class="stat-lbl">Alpha vs SPY</div></div></div>
+    <div class="stats-row"><div class="stat-card"><div class="stat-val navy">29</div><div class="stat-lbl">Total Picks</div></div><div class="stat-card"><div class="stat-val gold">1</div><div class="stat-lbl">Open</div></div><div class="stat-card"><div class="stat-val muted">28</div><div class="stat-lbl">Closed</div></div><div class="stat-card"><div class="stat-val gain" id="unrealized-pnl-val" data-realized="3.9657">+3.97%</div><div class="stat-lbl">Cumulative P/L</div></div><div class="stat-card"><div class="stat-val loss" id="spy-return-val">-1.83%</div><div class="stat-lbl">S&amp;P 500</div></div><div class="stat-card"><div class="stat-val gain" id="alpha-val" data-spybuild="-1.8280">+5.79%</div><div class="stat-lbl">Alpha vs SPY</div></div></div>
   </section>
 
   <section>
     <div class="section-label">📈 Open Positions</div>
-    <p style="color:var(--text-muted);font-style:italic">No open positions.</p>
+    <div class="picks-list">
+        <div class="pick-card short">
+          <div class="pick-header">
+            <div class="pick-title-group">
+              <div class="pick-ticker">COIN</div>
+              <div class="pick-sub">Financials · Medium-term</div>
+            </div>
+            <div class="pick-badges">
+              <span class="badge b-short">SHORT</span>
+              <span class="badge b-put">PUT</span>
+              <span class="badge b-above">Strong</span>
+            </div>
+          </div>
+          <div class="pick-body">
+            <div class="pick-metrics">
+              <div class="metric">
+                <label>Entry (Underlying)</label>
+                <div class="metric-val">$107.04</div>
+              </div>
+              <div class="metric">
+                <label>Current &amp; P&amp;L</label>
+                <div id="cp-wrap-68d0da44" class="metric-val flat">
+                  <span id="cp-68d0da44">$107.04</span>
+                  <span id="pnl-68d0da44" class="pnl-pill flat">+0.0%</span>
+                </div>
+              </div>
+              <div class="metric">
+                <label>Take Profit (Option)</label>
+                <div class="metric-val gain">$8.48</div>
+              </div>
+              <div class="metric">
+                <label>Stop (Option)</label>
+                <div class="metric-val loss">$1.97</div>
+              </div>
+            </div>
+
+            <div class="pick-progress">
+              <div class="progress-row">
+                <span class="p-stop">$1.97 stop</span>
+                <span class="p-rr">R/R 2.3:1</span>
+                <span class="p-target">$8.48 take profit</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill flat" style="width:30.1%"></div>
+              </div>
+            </div>
+
+            
+    <div class="options-block">
+      <div class="options-title">PUT Option Details · Max Loss = Premium Paid</div>
+      <div class="options-row">
+        <div class="opt-item">
+          <label>Strikes</label>
+          <div class="opt-val purple">$105 / $95</div>
+        </div>
+        <div class="opt-item">
+          <label>Expiry</label>
+          <div class="opt-val">2027-01-15</div>
+        </div>
+        <div class="opt-item">
+          <label>Premium Paid</label>
+          <div class="opt-val purple">$3.93/share</div>
+        </div>
+        <div class="opt-item">
+          <label>Break-Even at Expiry</label>
+          <div class="opt-val">$101.07</div>
+        </div>
+      </div>
+      <div class="options-row" style="margin-bottom:12px">
+        <div class="opt-item">
+          <label>IV Used</label>
+          <div class="opt-val">74.0%</div>
+        </div>
+        <div class="opt-item">
+          <label>Max Gain</label>
+          <div class="opt-val purple">$6.07/share</div>
+        </div>
+        <div class="opt-item">
+          <label>Max Loss</label>
+          <div class="opt-val loss">$3.93/share</div>
+        </div>
+        <div class="opt-item">
+          <label>Contract = 100 shares</label>
+          <div class="opt-val">×100</div>
+        </div>
+      </div>
+      <div class="greeks-row">
+        <div class="greek-cell">
+          <span class="greek-name">Delta</span>
+          <span class="greek-sym">Δ</span>
+          <div class="greek-val neg">-0.139</div>
+        </div>
+        <div class="greek-cell">
+          <span class="greek-name">Gamma</span>
+          <span class="greek-sym">Γ</span>
+          <div class="greek-val">0.0020</div>
+        </div>
+        <div class="greek-cell">
+          <span class="greek-name">Theta / day</span>
+          <span class="greek-sym">Θ</span>
+          <div class="greek-val neg">-0.015</div>
+        </div>
+        <div class="greek-cell">
+          <span class="greek-name">Vega / 1% IV</span>
+          <span class="greek-sym">ν</span>
+          <div class="greek-val pos">+0.022</div>
+        </div>
+      </div>
+    </div>
+
+            <div class="pick-sizing-row">
+              <span><strong>Position size:</strong> <span class="size-pill">7.9% of account</span></span>
+              <span><strong>Days held:</strong> 0d</span>
+              <span><strong>Instrument:</strong> Put</span>
+              <span><strong>Entered:</strong> Nov 29, 2026</span>
+            </div>
+
+            <div class="pick-thesis">Coinbase fell 35% from its October 29 high of $163.60 to $107.04 on November 27, as bitcoin slid about 31% from its October peak. The model ranks it at the very bottom on momentum and estimate revisions, and short interest is high. I bought one 105/95 put spread on November 30, so I make money if Coinbase keeps sliding toward $95.</div>
+            <div class="pick-catalyst">Earnings are not until February 11, after the January 15 expiry. The Fed meets December 8 to 9, and a rate hike would hit risky assets like crypto. The risk is a sharp bounce after a 35% drop.</div>
+
+            
+
+            
+    <div class="pick-chart">
+      <div class="chart-label">30-Day Price · COIN</div>
+      <div class="chart-wrap"><svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 560 120" style="width:100%;height:100px;display:block;overflow:visible">
+  <defs>
+    <linearGradient id="fill-COIN" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1f35" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0d1f35" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- fill under curve -->
+  <polygon points="14.0,108 14.0,18.0 32.3,23.8 50.7,20.8 69.0,13.1 87.4,23.0 105.7,28.8 124.1,34.8 142.4,32.9 160.8,31.4 179.1,33.6 197.4,54.7 215.8,61.8 234.1,52.3 252.5,44.8 270.8,63.0 289.2,65.6 307.5,63.9 325.9,68.8 344.2,63.7 362.6,70.7 380.9,74.4 399.2,84.1 417.6,90.1 435.9,95.7 454.3,97.7 472.6,106.3 491.0,97.8 509.3,105.8 527.7,104.1 546.0,100.0 546.0,108" fill="url(#fill-COIN)"/>
+  
+  <!-- Entry line -->
+  <line x1="14" y1="100.0" x2="546" y2="100.0"
+        stroke="#1d4ed8" stroke-width="1" stroke-dasharray="3,3" opacity="0.6"/>
+  <text x="548" y="100.0" dy="4" font-size="9" fill="#1d4ed8"
+        font-family="monospace">$107</text>
+  <!-- Stop line -->
+  <line x1="14" y1="107.4" x2="546" y2="107.4"
+        stroke="#6b6b6b" stroke-width="1.2" stroke-dasharray="5,3" opacity="0.7"/>
+  <text x="548" y="107.4" dy="4" font-size="9" fill="#6b6b6b"
+        font-family="monospace">$101</text>
+  <!-- Price line -->
+  <polyline points="14.0,18.0 32.3,23.8 50.7,20.8 69.0,13.1 87.4,23.0 105.7,28.8 124.1,34.8 142.4,32.9 160.8,31.4 179.1,33.6 197.4,54.7 215.8,61.8 234.1,52.3 252.5,44.8 270.8,63.0 289.2,65.6 307.5,63.9 325.9,68.8 344.2,63.7 362.6,70.7 380.9,74.4 399.2,84.1 417.6,90.1 435.9,95.7 454.3,97.7 472.6,106.3 491.0,97.8 509.3,105.8 527.7,104.1 546.0,100.0" fill="none" stroke="#0d1f35"
+            stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Last price dot -->
+  <circle cx="546.0" cy="100.0" r="3.5" fill="#0d1f35"/>
+</svg></div>
+      <div class="chart-legend">
+        
+        <span class="legend-item"><span class="legend-dot" style="border-top:1px dashed #1d4ed8;background:none"></span>Entry $107</span>
+        <span class="legend-item"><span class="legend-dot" style="border-top:1px dashed #6b6b6b;background:none"></span>Break-even $101</span>
+      </div>
+    </div>
+          </div>
+        </div>
+        </div>
   </section>
 
   <section>
@@ -831,7 +991,7 @@ footer .pub-credit { font-size:10px; color:rgba(255,255,255,.2); letter-spacing:
 
   <section>
     <div class="section-label">🌐 Cross-Asset Scoreboard</div>
-    <div class="table-wrap"><table><thead><tr><th>Instrument</th><th class="r">Close</th><th class="r">1W Chg</th><th class="r">YTD Chg</th></tr></thead><tbody><tr><td class="sh" colspan="4">Equities</td></tr><tr><td class="nm">SPY</td><td class="r">689.81</td><td class="r down">-8.56%</td><td class="r up">+1.2%</td></tr><tr><td class="nm">QQQ</td><td class="r">608.45</td><td class="r down">-10.51%</td><td class="r down">-1.0%</td></tr><tr><td class="nm">IWM</td><td class="r">256.61</td><td class="r down">-7.54%</td><td class="r up">+4.2%</td></tr><tr><td class="sh" colspan="4">Sector ETFs</td></tr><tr><td class="nm">XLK (Tech)</td><td class="r">149.01</td><td class="r down">-12.49%</td><td class="r up">+3.5%</td></tr><tr><td class="nm">XLF (Financials)</td><td class="r">54.57</td><td class="r down">-7.00%</td><td class="r down">-0.4%</td></tr><tr><td class="nm">XLV (Health Care)</td><td class="r">177.24</td><td class="r down">-6.15%</td><td class="r up">+14.5%</td></tr><tr><td class="nm">XLE (Energy)</td><td class="r">60.51</td><td class="r down">-6.85%</td><td class="r up">+35.3%</td></tr><tr><td class="nm">XLI (Industrials)</td><td class="r">156.37</td><td class="r down">-7.35%</td><td class="r up">+0.8%</td></tr><tr><td class="nm">XLY (Disc.)</td><td class="r">112.46</td><td class="r down">-6.27%</td><td class="r down">-5.8%</td></tr><tr><td class="nm">XLP (Staples)</td><td class="r">90.46</td><td class="r down">-2.05%</td><td class="r up">+16.5%</td></tr><tr><td class="nm">XLC (Comm.)</td><td class="r">100.03</td><td class="r down">-7.97%</td><td class="r down">-15.0%</td></tr><tr><td class="nm">XLB (Materials)</td><td class="r">48.34</td><td class="r down">-7.45%</td><td class="r up">+6.6%</td></tr><tr><td class="nm">XLRE (RE)</td><td class="r">42.46</td><td class="r down">-4.30%</td><td class="r up">+5.2%</td></tr><tr><td class="nm">XLU (Utilities)</td><td class="r">42.69</td><td class="r down">-3.07%</td><td class="r up">+0.0%</td></tr><tr><td class="sh" colspan="4">Vol & Credit</td></tr><tr><td class="nm">^VIX</td><td class="r">35.89</td><td class="r up">+85.96%</td><td class="r up">+140.1%</td></tr><tr><td class="nm">TLT</td><td class="r">81.45</td><td class="r up">+2.61%</td><td class="r down">-6.6%</td></tr><tr><td class="nm">HYG</td><td class="r">76.33</td><td class="r down">-0.79%</td><td class="r down">-5.3%</td></tr></tbody></table></div>
+    <div class="table-wrap"><table><thead><tr><th>Instrument</th><th class="r">Close</th><th class="r">1W Chg</th><th class="r">YTD Chg</th></tr></thead><tbody><tr><td class="sh" colspan="4">Equities</td></tr><tr><td class="nm">SPY</td><td class="r">728.32</td><td class="r up">+5.58%</td><td class="r up">+6.8%</td></tr><tr><td class="nm">QQQ</td><td class="r">650.99</td><td class="r up">+6.99%</td><td class="r up">+6.0%</td></tr><tr><td class="nm">IWM</td><td class="r">273.79</td><td class="r up">+6.69%</td><td class="r up">+11.2%</td></tr><tr><td class="sh" colspan="4">Sector ETFs</td></tr><tr><td class="nm">XLK (Tech)</td><td class="r">160.15</td><td class="r up">+7.48%</td><td class="r up">+11.2%</td></tr><tr><td class="nm">XLF (Financials)</td><td class="r">57.16</td><td class="r up">+4.75%</td><td class="r up">+4.4%</td></tr><tr><td class="nm">XLV (Health Care)</td><td class="r">184.20</td><td class="r up">+3.93%</td><td class="r up">+19.0%</td></tr><tr><td class="nm">XLE (Energy)</td><td class="r">61.67</td><td class="r up">+1.92%</td><td class="r up">+37.9%</td></tr><tr><td class="nm">XLI (Industrials)</td><td class="r">165.56</td><td class="r up">+5.88%</td><td class="r up">+6.7%</td></tr><tr><td class="nm">XLY (Disc.)</td><td class="r">119.97</td><td class="r up">+6.68%</td><td class="r up">+0.5%</td></tr><tr><td class="nm">XLP (Staples)</td><td class="r">92.68</td><td class="r up">+2.45%</td><td class="r up">+19.3%</td></tr><tr><td class="nm">XLC (Comm.)</td><td class="r">107.48</td><td class="r up">+7.45%</td><td class="r down">-8.7%</td></tr><tr><td class="nm">XLB (Materials)</td><td class="r">52.15</td><td class="r up">+7.88%</td><td class="r up">+15.0%</td></tr><tr><td class="nm">XLRE (RE)</td><td class="r">44.14</td><td class="r up">+3.96%</td><td class="r up">+9.4%</td></tr><tr><td class="nm">XLU (Utilities)</td><td class="r">43.73</td><td class="r up">+2.44%</td><td class="r up">+2.4%</td></tr><tr><td class="sh" colspan="4">Vol & Credit</td></tr><tr><td class="nm">^VIX</td><td class="r">23.81</td><td class="r down">-33.66%</td><td class="r up">+59.3%</td></tr><tr><td class="nm">TLT</td><td class="r">81.27</td><td class="r down">-0.22%</td><td class="r down">-6.8%</td></tr><tr><td class="nm">HYG</td><td class="r">76.61</td><td class="r up">+0.37%</td><td class="r down">-5.0%</td></tr></tbody></table></div>
   </section>
 
 </div>
