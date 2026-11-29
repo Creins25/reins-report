@@ -366,7 +366,7 @@ footer .pub-credit { font-size:10px; color:rgba(255,255,255,.2); letter-spacing:
   (function () {
   var PICKS = [];
   var PRICE_ASOF = 'Nov 27, 2026';
-  var BUILD_TIME = 'Nov 27, 9:59 PM ET';
+  var BUILD_TIME = 'Nov 29, 2:38 PM ET';
   var SPY_BASE = 741.8818;   // SPY dividend-adjusted close at inception, so live/base is total return (0 = alpha disabled)
 
   // CORS proxies: race for stock price only (option prices come from build time)
@@ -670,7 +670,9 @@ footer .pub-credit { font-size:10px; color:rgba(255,255,255,.2); letter-spacing:
 
   // ── Fetch live stock prices ────────────────────────────────────────────────
   function fetchPrices(eod) {
-    if (!PICKS || !PICKS.length) return;
+    // With no open positions there is nothing to fetch, but we still fall
+    // through to finish() so the indicator settles instead of spinning on
+    // "Updating prices…" forever.
     // Fetch every ticker at once rather than one after another, so the
     // indicator settles in one proxy round trip (about 6s worst case)
     // instead of one round trip per open position.
@@ -701,7 +703,7 @@ footer .pub-credit { font-size:10px; color:rgba(255,255,255,.2); letter-spacing:
       }
     }
 
-    PICKS.forEach(function (pick) {
+    (PICKS || []).forEach(function (pick) {
       // Skip pending picks ONLY if market hasn't opened yet (still showing PENDING)
       if (pick.pending && !isEffectivelyOpen(pick)) return;
       pending++;
@@ -770,7 +772,7 @@ footer .pub-credit { font-size:10px; color:rgba(255,255,255,.2); letter-spacing:
     </div>
     <div class="masthead-right">
       <div class="pub-week">2026-W48</div>
-      <div class="pub-date">November 23 to November 29, 2026 · Updated Nov 27, 2026</div>
+      <div class="pub-date">November 23 to November 29, 2026 · Updated Nov 29, 2026</div>
       <div style="margin-top:6px;display:flex;align-items:center;gap:10px;flex-wrap:wrap">
         <div id="live-indicator" style="color:rgba(255,255,255,.4)">⚫ MARKET CLOSED</div>
         <div id="live-ts" style="font-size:9.5px;color:rgba(255,255,255,.28);letter-spacing:.05em"></div>

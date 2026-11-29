@@ -692,7 +692,9 @@ SCRIPT_V5 = r'''(function () {
 
   // ── Fetch live stock prices ────────────────────────────────────────────────
   function fetchPrices(eod) {
-    if (!PICKS || !PICKS.length) return;
+    // With no open positions there is nothing to fetch, but we still fall
+    // through to finish() so the indicator settles instead of spinning on
+    // "Updating prices…" forever.
     // Fetch every ticker at once rather than one after another, so the
     // indicator settles in one proxy round trip (about 6s worst case)
     // instead of one round trip per open position.
@@ -723,7 +725,7 @@ SCRIPT_V5 = r'''(function () {
       }
     }
 
-    PICKS.forEach(function (pick) {
+    (PICKS || []).forEach(function (pick) {
       // Skip pending picks ONLY if market hasn't opened yet (still showing PENDING)
       if (pick.pending && !isEffectivelyOpen(pick)) return;
       pending++;
