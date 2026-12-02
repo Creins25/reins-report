@@ -364,9 +364,9 @@ footer .pub-credit { font-size:10px; color:rgba(255,255,255,.2); letter-spacing:
 </style>
   <script>
   (function () {
-  var PICKS = [{"id": "68d0da44", "ticker": "COIN", "entry": 107.04, "direction": "short", "stop": 120.0, "target": 95.0, "instrument": "put", "entry_premium": 3.93, "premium": 3.93, "delta": -0.139, "gamma": 0.002, "build_premium": 3.3, "build_spot": 109.59, "pending": false, "account_risk_pct": 7.9, "strike": 105.0, "expiry": "2027-01-15", "is_credit": false, "short_strike": 95.0, "spread_kind": "bear_put", "pnl_weight": 7.9}];
-  var PRICE_ASOF = 'Dec 01, 2026';
-  var BUILD_TIME = 'Dec 02, 7:11 AM ET';
+  var PICKS = [{"id": "68d0da44", "ticker": "COIN", "entry": 107.04, "direction": "short", "stop": 120.0, "target": 95.0, "instrument": "put", "entry_premium": 3.93, "premium": 3.93, "delta": -0.139, "gamma": 0.002, "build_premium": 3.6, "build_spot": 108.735, "pending": false, "account_risk_pct": 7.9, "strike": 105.0, "expiry": "2027-01-15", "is_credit": false, "short_strike": 95.0, "spread_kind": "bear_put", "pnl_weight": 7.9}];
+  var PRICE_ASOF = 'Dec 02, 2026';
+  var BUILD_TIME = 'Dec 02, 11:29 AM ET';
   var SPY_BASE = 741.8818;   // SPY dividend-adjusted close at inception, so live/base is total return (0 = alpha disabled)
 
   // CORS proxies: race for stock price only (option prices come from build time)
@@ -816,7 +816,7 @@ footer .pub-credit { font-size:10px; color:rgba(255,255,255,.2); letter-spacing:
 
   <section>
     <div class="section-label">📊 Track Record</div>
-    <div class="stats-row"><div class="stat-card"><div class="stat-val navy">29</div><div class="stat-lbl">Total Picks</div></div><div class="stat-card"><div class="stat-val gold">1</div><div class="stat-lbl">Open</div></div><div class="stat-card"><div class="stat-val muted">28</div><div class="stat-lbl">Closed</div></div><div class="stat-card"><div class="stat-val gain" id="unrealized-pnl-val" data-realized="3.9657">+3.97%</div><div class="stat-lbl">Cumulative P/L</div></div><div class="stat-card"><div class="stat-val loss" id="spy-return-val">-0.38%</div><div class="stat-lbl">S&amp;P 500</div></div><div class="stat-card"><div class="stat-val gain" id="alpha-val" data-spybuild="-0.3817">+4.35%</div><div class="stat-lbl">Alpha vs SPY</div></div></div>
+    <div class="stats-row"><div class="stat-card"><div class="stat-val navy">29</div><div class="stat-lbl">Total Picks</div></div><div class="stat-card"><div class="stat-val gold">1</div><div class="stat-lbl">Open</div></div><div class="stat-card"><div class="stat-val muted">28</div><div class="stat-lbl">Closed</div></div><div class="stat-card"><div class="stat-val gain" id="unrealized-pnl-val" data-realized="3.9657">+3.97%</div><div class="stat-lbl">Cumulative P/L</div></div><div class="stat-card"><div class="stat-val loss" id="spy-return-val">-0.44%</div><div class="stat-lbl">S&amp;P 500</div></div><div class="stat-card"><div class="stat-val gain" id="alpha-val" data-spybuild="-0.4424">+4.41%</div><div class="stat-lbl">Alpha vs SPY</div></div></div>
   </section>
 
   <section>
@@ -955,7 +955,7 @@ footer .pub-credit { font-size:10px; color:rgba(255,255,255,.2); letter-spacing:
     </linearGradient>
   </defs>
   <!-- fill under curve -->
-  <polygon points="14.0,108 14.0,20.8 32.3,13.1 50.7,23.0 69.0,28.8 87.4,34.8 105.7,32.9 124.1,31.4 142.4,33.6 160.8,54.7 179.1,61.8 197.4,52.3 215.8,44.8 234.1,63.0 252.5,65.6 270.8,63.9 289.2,68.8 307.5,63.7 325.9,70.7 344.2,74.4 362.6,84.1 380.9,90.1 399.2,95.7 417.6,97.7 435.9,106.3 454.3,97.8 472.6,105.8 491.0,104.1 509.3,100.0 527.7,103.9 546.0,96.8 546.0,108" fill="url(#fill-COIN)"/>
+  <polygon points="14.0,108 14.0,13.1 32.3,23.0 50.7,28.8 69.0,34.8 87.4,32.9 105.7,31.4 124.1,33.6 142.4,54.7 160.8,61.8 179.1,52.3 197.4,44.8 215.8,63.0 234.1,65.6 252.5,63.9 270.8,68.8 289.2,63.7 307.5,70.7 325.9,74.4 344.2,84.1 362.6,90.1 380.9,95.7 399.2,97.7 417.6,106.3 435.9,97.8 454.3,105.8 472.6,104.1 491.0,100.0 509.3,103.9 527.7,96.8 546.0,97.9 546.0,108" fill="url(#fill-COIN)"/>
   
   <!-- Entry line -->
   <line x1="14" y1="100.0" x2="546" y2="100.0"
@@ -968,10 +968,10 @@ footer .pub-credit { font-size:10px; color:rgba(255,255,255,.2); letter-spacing:
   <text x="548" y="107.4" dy="4" font-size="9" fill="#6b6b6b"
         font-family="monospace">$101</text>
   <!-- Price line -->
-  <polyline points="14.0,20.8 32.3,13.1 50.7,23.0 69.0,28.8 87.4,34.8 105.7,32.9 124.1,31.4 142.4,33.6 160.8,54.7 179.1,61.8 197.4,52.3 215.8,44.8 234.1,63.0 252.5,65.6 270.8,63.9 289.2,68.8 307.5,63.7 325.9,70.7 344.2,74.4 362.6,84.1 380.9,90.1 399.2,95.7 417.6,97.7 435.9,106.3 454.3,97.8 472.6,105.8 491.0,104.1 509.3,100.0 527.7,103.9 546.0,96.8" fill="none" stroke="#0d1f35"
+  <polyline points="14.0,13.1 32.3,23.0 50.7,28.8 69.0,34.8 87.4,32.9 105.7,31.4 124.1,33.6 142.4,54.7 160.8,61.8 179.1,52.3 197.4,44.8 215.8,63.0 234.1,65.6 252.5,63.9 270.8,68.8 289.2,63.7 307.5,70.7 325.9,74.4 344.2,84.1 362.6,90.1 380.9,95.7 399.2,97.7 417.6,106.3 435.9,97.8 454.3,105.8 472.6,104.1 491.0,100.0 509.3,103.9 527.7,96.8 546.0,97.9" fill="none" stroke="#0d1f35"
             stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
   <!-- Last price dot -->
-  <circle cx="546.0" cy="96.8" r="3.5" fill="#0d1f35"/>
+  <circle cx="546.0" cy="97.9" r="3.5" fill="#0d1f35"/>
 </svg></div>
       <div class="chart-legend">
         
