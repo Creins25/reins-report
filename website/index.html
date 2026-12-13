@@ -364,9 +364,9 @@ footer .pub-credit { font-size:10px; color:rgba(255,255,255,.2); letter-spacing:
 </style>
   <script>
   (function () {
-  var PICKS = [{"id": "68d0da44", "ticker": "COIN", "entry": 107.04, "direction": "short", "stop": 120.0, "target": 95.0, "instrument": "put", "entry_premium": 3.93, "premium": 3.93, "delta": -0.139, "gamma": 0.002, "build_premium": 6.225, "build_spot": 97.53, "pending": false, "account_risk_pct": 7.9, "strike": 105.0, "expiry": "2027-01-15", "is_credit": false, "short_strike": 95.0, "spread_kind": "bear_put", "pnl_weight": 7.9}, {"id": "6181b1e5", "ticker": "HOOD", "entry": 67.13, "direction": "short", "stop": 82.0, "target": 60.0, "instrument": "put", "entry_premium": 2.13, "premium": 2.13, "delta": -0.097, "gamma": 0.002, "build_premium": 2.125, "build_spot": 67.13, "pending": false, "account_risk_pct": 4.3, "strike": 65.0, "expiry": "2027-02-19", "is_credit": false, "short_strike": 60.0, "spread_kind": "bear_put", "pnl_weight": 4.3}];
+  var PICKS = [{"id": "68d0da44", "ticker": "COIN", "entry": 107.04, "direction": "short", "stop": 120.0, "target": 95.0, "instrument": "put", "entry_premium": 3.93, "premium": 3.93, "delta": -0.139, "gamma": 0.002, "build_premium": 6.225, "build_spot": 97.53, "pending": false, "account_risk_pct": 7.9, "strike": 105.0, "expiry": "2027-01-15", "is_credit": false, "short_strike": 95.0, "spread_kind": "bear_put", "pnl_weight": 7.9}, {"id": "6181b1e5", "ticker": "HOOD", "entry": 67.13, "direction": "short", "stop": 79.0, "target": 60.0, "instrument": "put", "entry_premium": 2.13, "premium": 2.13, "delta": -0.097, "gamma": 0.002, "build_premium": 2.125, "build_spot": 67.13, "pending": false, "account_risk_pct": 4.3, "strike": 65.0, "expiry": "2027-02-19", "is_credit": false, "short_strike": 60.0, "spread_kind": "bear_put", "pnl_weight": 4.3}];
   var PRICE_ASOF = 'Dec 11, 2026';
-  var BUILD_TIME = 'Dec 13, 3:43 PM ET';
+  var BUILD_TIME = 'Dec 13, 3:49 PM ET';
   var SPY_BASE = 741.8818;   // SPY dividend-adjusted close at inception, so live/base is total return (0 = alpha disabled)
 
   // CORS proxies: race for stock price only (option prices come from build time)
@@ -787,10 +787,10 @@ footer .pub-credit { font-size:10px; color:rgba(255,255,255,.2); letter-spacing:
 
   <div class="market-overview">
     <div class="overview-kicker">Market Structure · 2026-W51</div>
-    <div class="overview-theme">The Fed raised rates again and the S&P fell 3.1% last week. My Coinbase put spread is up about 45%, and I am adding one Robinhood put spread.</div>
+    <div class="overview-theme">The Fed raised rates again and the S&P fell 3.1% last week. My Coinbase put spread is still well ahead, and I am adding one Robinhood put spread.</div>
     <div class="overview-body"><p>The Fed raised rates a quarter point on Wednesday, December 9, to a range of 4.00% to 4.25%, and its officials now expect rates near 4.6% by the end of 2027. That means more hikes are likely. November inflation came out Thursday at 3.7% over the past year, or 2.9% without food and energy, about what forecasters expected. Stocks fell 2.9% that day anyway. The S&P lost 3.1% on the week and the VIX rose to 23.3. Energy fell 6.5% as oil dropped 7%, utilities fell 5.9%, and small companies fell 4.6%. Communication was the only sector that rose. Bitcoin steadied, up 3.5% to about $46,900.</p>
-<p>My Coinbase put spread had its scariest day yet on Wednesday, when Coinbase jumped to $111.72 after the Fed and the spread fell to about $2.90. That was still above the $1.97 stop, and the stock slid back to $97.53 by Friday, leaving the spread up about 45%. The take profit is $8.48. It closes by Thursday, December 24.</p>
-<p>The model's only pick this week was a short on SanDisk, a memory chip maker, and I skipped it because I stay away from chip and AI stocks. The credit spread screen offered sold calls on Intel and HPE, which I also skipped. Next on the model's list with options that trade was Robinhood, down 46% from its September high, so I bought one put spread there. It is a smaller bet than the model wanted because it leans the same way as Coinbase.</p>
+<p>My Coinbase put spread had its scariest day yet on Wednesday, when Coinbase jumped to $111.72 that morning, before the Fed decision, and the spread fell to about $2.90. That was still above the $1.97 stop. The stock slid back to $97.53 by Friday. The spread was up somewhere between 35% and 60% at the close, depending on which price you use, because the quotes on one of its two options were unusually wide. The take profit is $8.48. It closes by Thursday, December 24.</p>
+<p>The model's only pick this week was a short on SanDisk, a memory chip maker, and I skipped it because I stay away from chip and AI stocks. The credit spread screen offered sold calls on Intel and HPE, which I also skipped. The next short on the model's list that passed its options checks was Robinhood, down 46% from its September high, so I bought one put spread there. It is a smaller bet than the model wanted because it leans the same way as Coinbase.</p>
 <p>This week brings wholesale prices on Tuesday, retail sales on Wednesday, and a big quarterly options expiration on Friday.</p></div>
   </div>
 
@@ -1099,8 +1099,8 @@ footer .pub-credit { font-size:10px; color:rgba(255,255,255,.2); letter-spacing:
               <span><strong>Entered:</strong> Dec 13, 2026</span>
             </div>
 
-            <div class="pick-thesis">Robinhood fell 46% from its September 3 high of $124.72 to $67.13 on December 11, including 21% in the last month, as bitcoin slid and the Fed raised rates on December 9. The model ranks it near the bottom on momentum, and insiders have been selling. I bought one 65/60 put spread on December 14, so I make money if Robinhood keeps sliding toward $60.</div>
-            <div class="pick-catalyst">Earnings are not until February 10, after the January 29 force-close. The risk is a bounce if bitcoin recovers. Until my Coinbase spread closes on December 24, both trades lean the same way.</div>
+            <div class="pick-thesis">Robinhood fell 46% from its September 3 high of $124.72 to $67.13 on December 11, including about 21% in the last month, as bitcoin slid and the Fed raised rates on December 9. The model ranks it near the bottom on momentum, and its CEO and CFO have sold shares since September, though one board member bought about $15 million of stock on November 25. I bought one 65/60 put spread on December 14, so I make money if Robinhood keeps sliding toward $60.</div>
+            <div class="pick-catalyst">Earnings are expected around February 10, after the January 29 force-close. The risk is a bounce if bitcoin recovers. Until my Coinbase spread closes on December 24, both trades lean the same way.</div>
 
             
 
