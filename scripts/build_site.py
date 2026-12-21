@@ -585,7 +585,9 @@ SCRIPT_V5 = r'''(function () {
     }
     if (wrapEl) wrapEl.className = 'metric-val ' + cls;
     if (fillEl) {
-      var total = pick.direction === 'short' ? pick.entry - pick.stop  : pick.target - pick.entry;
+      // Progress toward the target: for a short the stock has to fall from entry
+      // to target (the old formula used the stop, so the bar never moved).
+      var total = pick.direction === 'short' ? pick.entry - pick.target : pick.target - pick.entry;
       var ref   = liveSpot != null ? liveSpot : pick.entry;
       var moved = pick.direction === 'short' ? pick.entry - ref : ref - pick.entry;
       var w = total > 0 ? Math.max(0, Math.min(100, moved / total * 100)) : 0;
@@ -1420,7 +1422,7 @@ def _build_picks_html(picks_df: pd.DataFrame) -> str:
         # Entered-date logic — hide "When to Buy" once position is open
         try:
             added_dt      = date.fromisoformat(str(row.get("date_added","")).strip())
-            already_in    = added_dt <= date.today()
+            already_in    = added_dt <= _et_today()
             entered_label = added_dt.strftime("%b %d, %Y")
         except Exception:
             already_in    = False
@@ -1650,7 +1652,7 @@ def _current_week_str() -> str:
       3. Most recent past week with an entry file.
       4. Today's ISO week as last-resort fallback.
     """
-    today = date.today()
+    today = _et_today()
     iso   = today.isocalendar()
     # 1) Check NEXT week first (Sunday picks → trade Monday)
     next_week = today + timedelta(days=7)
@@ -2128,7 +2130,7 @@ def build_site(week_str: str | None = None) -> Path:
       a solicitation of any kind. Past performance does not guarantee future results.
       Options involve significant risk and are not suitable for all investors.
     </div>
-    <div class="pub-credit">The Reins Report · {date.today().year} · Independent Research</div>
+    <div class="pub-credit">The Reins Report · {_et_today().year} · Independent Research</div>
   </div>
 </footer>
 

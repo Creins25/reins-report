@@ -10,11 +10,23 @@ P&L convention:
 """
 
 import uuid
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 import pandas as pd
 import yfinance as yf
+
+
+def _et_today() -> date:
+    """Today's date in New York. The GitHub runner is on UTC, so date.today()
+    rolls over a day early for builds after 7 or 8 PM Eastern (that made
+    "Days held" show one extra day every evening)."""
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("America/New_York")).date()
+    except Exception:
+        return date.today()
+
 
 _PROJECT_ROOT = Path(__file__).resolve().parent.parent
 LEDGER_PATH = _PROJECT_ROOT / "data" / "picks_ledger.csv"
@@ -91,7 +103,7 @@ def _get_friday_close(ticker: str) -> tuple[float, date]:
     Returns (price, actual_date).
     Raises ValueError if no data is found.
     """
-    today = date.today()
+    today = _et_today()
     # Most recent Friday on or before today
     days_since_friday = (today.weekday() - 4) % 7
     friday = today - timedelta(days=days_since_friday)
@@ -162,7 +174,7 @@ def add_pick(
     entry_price, price_date = _get_friday_close(ticker)
     print(f"  Entry price: ${entry_price:.2f} ({price_date})")
 
-    today = date.today()
+    today = _et_today()
     iso = today.isocalendar()
     week_str = f"{iso.year}-W{iso.week:02d}"
     pick_id = str(uuid.uuid4())[:8]  # 8-char prefix — readable, low collision risk
@@ -274,7 +286,7 @@ def _mark_closed_internal(df: pd.DataFrame, idx: int, reason: str, close_price: 
         status = "closed_winner" if (pnl or 0) > 0 else "closed_loser"
 
     df.at[idx, "status"]          = status
-    df.at[idx, "date_closed"]     = date.today().isoformat()
+    df.at[idx, "date_closed"]     = _et_today().isoformat()
     df.at[idx, "close_price"]     = round(close_price, 4)
     df.at[idx, "close_reason"]    = reason
     df.at[idx, "realized_pnl_pct"] = round(pnl, 4) if pnl is not None else ""
@@ -339,7 +351,7 @@ def get_open_picks() -> pd.DataFrame:
         axis=1,
     )
     open_df["days_held"] = open_df["date_added"].apply(
-        lambda d: (date.today() - date.fromisoformat(d)).days if d else None
+        lambda d: (_et_today() - date.fromisoformat(d)).days if d else None
     )
     # Pending picks shown first, then placed picks sorted by P&L
     return open_df.sort_values(["is_pending", "live_pnl_pct"], ascending=[False, False])
